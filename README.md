@@ -19,7 +19,7 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a logical and ba
     * **2** *Sunflowers* + *Glass Bottle*
 * **Raw Synthetic Leather**
   * Treat a **Fabric Base** with a **Seed Oil Bottle** to craft *Raw Synthetic Leather*.
-* **Curing & Smelting** to **vanilla Leather**
+* **Curing & Smelting** to vanilla **Leather**
   * Process **Raw Synthetic Leather** in a *Furnace*, *Blast Furnace*, *Smoker*, or over a *Campfire* to produce standard *vanilla Leather*.
 
 ---

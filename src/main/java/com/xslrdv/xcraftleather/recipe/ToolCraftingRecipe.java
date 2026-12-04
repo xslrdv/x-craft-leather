@@ -92,7 +92,7 @@ public class ToolCraftingRecipe implements CraftingRecipe {
                 ItemStack toolCopy = stack.copy();
 
                 if (!toolCopy.has(DataComponents.UNBREAKABLE)) {
-                    int damage = stack.is(ItemTags.AXES) ? 5 : 1;
+                    int damage = stack.is(ItemTags.AXES) ? 3 : 1;
                     int newDamage = toolCopy.getDamageValue() + damage;
 
                     if (newDamage < toolCopy.getMaxDamage()) {
