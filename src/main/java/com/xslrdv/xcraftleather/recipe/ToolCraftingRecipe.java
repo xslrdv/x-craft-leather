@@ -4,13 +4,13 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import com.xslrdv.xcraftleather.registry.ModRecipes;
+import com.xslrdv.xcraftleather.registry.ModTags;
 
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
-import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
@@ -88,7 +88,7 @@ public class ToolCraftingRecipe implements CraftingRecipe {
         for (int i = 0; i < input.size(); i++) {
             ItemStack stack = input.getItem(i);
 
-            if (stack.is(ItemTags.AXES) || stack.is(Tags.Items.TOOLS_SHEAR)) {
+            if (stack.is(ModTags.AXE_TOOLS) || stack.is(Tags.Items.TOOLS_SHEAR)) {
                 ItemStack toolCopy = stack.copy();
 
                 if (!toolCopy.has(DataComponents.UNBREAKABLE)) {

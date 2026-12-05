@@ -2,7 +2,7 @@
   "type": "xcraftleather:tool_shapeless",
   "category": "misc",
   "ingredients": [
-    "#minecraft:axes",
+    "#xcraftleather:axe_tools",
     "#minecraft:logs"
   ],
   "result": {

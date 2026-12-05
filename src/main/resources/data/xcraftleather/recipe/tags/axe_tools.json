@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:axes",
+    { "id": "#c:tools/paxel", "required": false },
+    { "id": "#c:tools/paxels", "required": false },
+    { "id": "#c:tools/multi_tool", "required": false },
+    { "id": "#c:tools/multi_tools", "required": false },
+    { "id": "#c:tools/multitool", "required": false }
+  ]
+}
