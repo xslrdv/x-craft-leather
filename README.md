@@ -34,31 +34,17 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a logical and ba
 
 ---
 
-## 🛠️ Installation & Requirements
+## 🛠️ Requirements
 
-### Requirements
 1. **Minecraft**: `26.3`
 2. Mod Loader: **NeoForge** `26.3.0.95+`
-
-### Installation
-1. Download and install **NeoForge** (version `26.3.0.95` or higher) for **Minecraft** `26.3`.
-2. Download the latest release of **X Craft Leather**.
-3. Place the `.jar` file into your `.minecraft/mods` folder.
-4. Launch the game and enjoy!
 
 ---
 
 ## 🌐 Supported Languages
 
-* English (`en_us`)
-* German (`de_de`)
-* Polish (`pl_pl`)
-* Russian (`ru_ru`)
-* Ukrainian (`uk_ua`)
-
----
-
-## 📄 License
-
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.  
-See the [LICENSE](LICENSE) file for details.
+* English
+* German
+* Polish
+* Russian
+* Ukrainian
