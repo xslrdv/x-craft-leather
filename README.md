@@ -22,7 +22,7 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a balanced full 
 * **Curing & Smelting** to vanilla **Leather**
   * Process **Raw Synthetic Leather** in a *Furnace*, *Blast Furnace*, *Smoker*, or over a *Campfire* to produce standard *vanilla Leather*.
 
-*Note*: Any modded multi-tools (such as Paxels or Multitools using standard #c:tools/paxel or #c:tools/multitool tags) can also be used in place of a Axe.*
+*Note: Any modded multi-tools (such as Paxels or Multitools using standard #c:tools/paxel or #c:tools/multitool tags) can also be used in place of a Axe.*
 
 ---
 
