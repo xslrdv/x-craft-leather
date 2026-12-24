@@ -3,7 +3,8 @@
   "package": "com.xslrdv.xcraftleather.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "StackedContentsMixin"
+    "StackedContentsMixin",
+    "ServerPlaceRecipeMixin"
   ],
   "injectors": {
     "defaultRequire": 1

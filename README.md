@@ -1,6 +1,6 @@
 # 🧵 X Craft Leather
 
-A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a logical and balanced full crafting cycle for **Raw Synthetic Leather**. Harvest **Bast** from *Log*, weave a **Fabric Base**, treat it with **Seed Oil Bottle**, and smelt it into vanilla *leather* - all without *harming* a single *animal*. No need to kill animals.
+A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a balanced full crafting cycle for **Leather** without killing animals. Harvest **Bast** from *Log*, weave a **Fabric Base**, treat it with **Seed Oil Bottle**, and smelt it into vanilla *leather* - all without *harming* a single *animal*.
 
 ---
 
@@ -15,13 +15,14 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a logical and ba
 * **Seed Oil Bottle**
   * Fill a *Glass Bottle* with plant oils using one of three balanced recipes:
     * **3** *Wheat Seeds* + *Glass Bottle*
-    * **3** *Pumpkin Seeds* + *Glass Bottle*
-    * **2** *Sunflowers* + *Glass Bottle*
+    * **2** *Pumpkin Seeds* + *Glass Bottle*
+    * **1** *Sunflowers* + *Glass Bottle*
 * **Raw Synthetic Leather**
   * Treat a **Fabric Base** with a **Seed Oil Bottle** to craft *Raw Synthetic Leather*.
 * **Curing & Smelting** to vanilla **Leather**
   * Process **Raw Synthetic Leather** in a *Furnace*, *Blast Furnace*, *Smoker*, or over a *Campfire* to produce standard *vanilla Leather*.
-* ***Note**: Any modded multi-tools (such as Paxels or Multitools using standard #c:tools/paxel or #c:tools/multitool tags) can also be used in place of a Axe.*
+
+*Note*: Any modded multi-tools (such as Paxels or Multitools using standard #c:tools/paxel or #c:tools/multitool tags) can also be used in place of a Axe.*
 
 ---
 
@@ -36,8 +37,8 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a logical and ba
 
 ## 🛠️ Requirements
 
-1. **Minecraft**: `26.3`
-2. Mod Loader: **NeoForge** `26.3.0.95+`
+1. **Minecraft**: `26.4.1`
+2. Mod Loader: **NeoForge** `26.4.1.3-beta+`
 
 ---
 
