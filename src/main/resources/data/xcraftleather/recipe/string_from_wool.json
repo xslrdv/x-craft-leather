@@ -2,8 +2,8 @@
   "type": "xcraftleather:tool_shapeless",
   "category": "misc",
   "ingredients": [
-    "#c:tools/shear",
-    "#minecraft:wool"
+    "#minecraft:wool",
+    "#c:tools/shear"
   ],
   "result": {
     "id": "minecraft:string",

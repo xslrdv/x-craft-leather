@@ -83,7 +83,8 @@ public class ToolCraftingRecipe implements CraftingRecipe {
                         return false;
                     }
 
-                    if (stack.is(Tags.Items.TOOLS_SHEAR) && !stack.canPerformAction(ItemAbilities.SHEARS_HARVEST)) {
+                    if (stack.is(Tags.Items.TOOLS_SHEAR) && !stack.is(ModTags.AXE_TOOLS)
+                            && !stack.canPerformAction(ItemAbilities.SHEARS_HARVEST)) {
                         return false;
                     }
                 }
