@@ -1,5 +1,10 @@
 # 🧵 X Craft Leather
 
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4.1-green?style=flat-square&logo=minecraft)
+![Mod Loader](https://img.shields.io/badge/NeoForge-26.4.1.3--beta%2B-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)
+
+
 A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a balanced full crafting cycle for **Leather** without killing animals. Harvest **Bast** from *Log*, weave a **Fabric Base**, treat it with **Seed Oil Bottle**, and smelt it into vanilla *leather* - all without *harming* a single *animal*.
 
 ---
