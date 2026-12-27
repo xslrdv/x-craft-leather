@@ -75,12 +75,28 @@ public class ToolCraftingRecipe implements CraftingRecipe {
         for (int i = 0; i < input.size(); i++) {
             ItemStack stack = input.getItem(i);
             if (!stack.isEmpty()) {
-
                 if (stack.is(ModTags.AXE_TOOLS) || stack.is(Tags.Items.TOOLS_SHEAR)) {
-                    ItemAccess access = ItemAccess.forStack(stack);
-                    EnergyHandler energy = stack.getCapability(Capabilities.Energy.ITEM, access);
-                    if (energy != null && energy.getAmountAsInt() < ENERGY_COST) {
-                        return false;
+                    boolean hasEnergyCap = false;
+                    boolean hasEnoughEnergy = false;
+
+                    EnergyHandler energy = stack.getCapability(Capabilities.Energy.ITEM, ItemAccess.forStack(stack));
+                    if (energy != null) {
+                        hasEnergyCap = true;
+                        hasEnoughEnergy = energy.getAmountAsInt() >= ENERGY_COST;
+                    }
+
+                    boolean hasDurability = stack.isDamageableItem()
+                            && !stack.has(DataComponents.UNBREAKABLE)
+                            && stack.getDamageValue() < stack.getMaxDamage();
+
+                    if (hasEnergyCap) {
+                        if (!hasEnoughEnergy && !hasDurability) {
+                            return false;
+                        }
+                    } else if (stack.isDamageableItem() && !stack.has(DataComponents.UNBREAKABLE)) {
+                        if (!hasDurability) {
+                            return false;
+                        }
                     }
 
                     if (stack.is(Tags.Items.TOOLS_SHEAR) && !stack.is(ModTags.AXE_TOOLS)
@@ -102,7 +118,7 @@ public class ToolCraftingRecipe implements CraftingRecipe {
         return this.result.create();
     }
 
-    @Override
+	@Override
     public NonNullList<ItemStack> getRemainingItems(CraftingInput input) {
         NonNullList<ItemStack> remaining = NonNullList.withSize(input.size(), ItemStack.EMPTY);
 
@@ -111,11 +127,9 @@ public class ToolCraftingRecipe implements CraftingRecipe {
 
             if (stack.is(ModTags.AXE_TOOLS) || stack.is(Tags.Items.TOOLS_SHEAR)) {
                 ItemStack toolCopy = stack.copy();
+                EnergyHandler energy = toolCopy.getCapability(Capabilities.Energy.ITEM, ItemAccess.forStack(toolCopy));
 
-                ItemAccess access = ItemAccess.forStack(toolCopy);
-                EnergyHandler energy = toolCopy.getCapability(Capabilities.Energy.ITEM, access);
                 if (energy != null) {
-                    // First, we try to process the write-off in the standard way using extract FE
                     int extracted;
                     try (Transaction tx = Transaction.openRoot()) {
                         extracted = energy.extract(ENERGY_COST, tx);
@@ -124,10 +138,12 @@ public class ToolCraftingRecipe implements CraftingRecipe {
                         }
                     }
 
-                    // If extract return 0, call setDamageValue(current + 1) in ItemStackMixin,
-                    // it will intercept this, drain the energy FE, and NOT register the damage
+                    // Если энергии не хватило — тратим прочность (если предмет её имеет)
                     if (extracted < ENERGY_COST) {
-                        toolCopy.setDamageValue(toolCopy.getDamageValue() + 1);
+                        if (toolCopy.isDamageableItem() && !toolCopy.has(DataComponents.UNBREAKABLE)) {
+                            int newDamage = Math.min(toolCopy.getMaxDamage(), toolCopy.getDamageValue() + 1);
+                            toolCopy.setDamageValue(newDamage);
+                        }
                     }
 
                     remaining.set(i, toolCopy);

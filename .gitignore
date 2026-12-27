@@ -24,6 +24,7 @@ bin/
 !**/src/**/bin/
 
 .vscode/
+!.vscode/settings.json
 
 .DS_Store
 
