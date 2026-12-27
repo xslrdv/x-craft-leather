@@ -76,6 +76,10 @@ public class ToolCraftingRecipe implements CraftingRecipe {
             ItemStack stack = input.getItem(i);
             if (!stack.isEmpty()) {
                 if (stack.is(ModTags.AXE_TOOLS) || stack.is(Tags.Items.TOOLS_SHEAR)) {
+                    if (stack.is(Tags.Items.TOOLS_SHEAR) && !stack.canPerformAction(ItemAbilities.SHEARS_CARVE)) {
+                        return false;
+                    }
+
                     boolean hasEnergyCap = false;
                     boolean hasEnoughEnergy = false;
 
@@ -97,11 +101,6 @@ public class ToolCraftingRecipe implements CraftingRecipe {
                         if (!hasDurability) {
                             return false;
                         }
-                    }
-
-                    if (stack.is(Tags.Items.TOOLS_SHEAR) && !stack.is(ModTags.AXE_TOOLS)
-                            && !stack.canPerformAction(ItemAbilities.SHEARS_HARVEST)) {
-                        return false;
                     }
                 }
 
